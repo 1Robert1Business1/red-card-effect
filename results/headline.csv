@@ -1,0 +1,9 @@
+goals_by,when,ratio,low,high
+ten men,after the card,0.598,0.573,0.62
+opponents,after the card,1.476,1.443,1.513
+both sides,after the card,1.055,1.035,1.077
+ten men,15 minutes before,0.867,0.814,0.918
+opponents,15 minutes before,1.12,1.068,1.172
+both sides,15 minutes before,1.0,0.963,1.038
+ten men,"after, allowing for before",0.689,0.641,0.742
+opponents,"after, allowing for before",1.317,1.251,1.393
