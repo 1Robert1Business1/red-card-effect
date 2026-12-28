@@ -30,6 +30,10 @@ def file_names():
     return [f"{name}-{y}-{y + 1}.json" for name, first in starts for y in range(first, LAST_SEASON + 1)]
 
 
+def missing():
+    return [name for name in file_names() if not (RAW / name).exists()]
+
+
 def fetch(name):
     target = RAW / name
     if target.exists():
@@ -37,7 +41,9 @@ def fetch(name):
     with urlopen(f"{BASE}/{name}", timeout=60) as response:
         body = response.read()
     json.loads(body)  # a cut-off download fails here instead of being saved
-    target.write_bytes(body)
+    part = target.with_suffix(".part")
+    part.write_bytes(body)
+    part.replace(target)  # the real name only ever holds a complete file
 
 
 def main():

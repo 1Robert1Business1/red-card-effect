@@ -72,10 +72,10 @@ MATCHES = {
 
 @pytest.fixture(scope="module")
 def db(tmp_path_factory):
-    folder = tmp_path_factory.mktemp("raw")
+    folder = tmp_path_factory.mktemp("it's [raw]")
     for name, matches in MATCHES.items():
         (folder / f"{name}.json").write_text(json.dumps(matches))
-    return build((folder / "*.json").as_posix(), ":memory:")
+    return build(folder, ":memory:")
 
 
 def rows(db, table, home, columns):
