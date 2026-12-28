@@ -1,6 +1,6 @@
 # Red Card Effect
 
-What happens to the goals in a football match after a player is sent off? I compared 6,167 sendings-off with similar matches that had none, using 49,055 matches from 12 European leagues between 2009 and 2025.
+What happens to the goals in a football match after a player is sent off? I compared 6,167 sendings-off with similar matches that had no card by the same minute, using 49,055 matches from 12 European leagues. Five leagues run from 2009-10 and seven from 2014-15, all up to 2024-25.
 
 **A red card mostly moves goals from one side to the other. It adds very few.**
 
@@ -23,7 +23,7 @@ This project takes the clock out of the answer, then checks whether the new answ
 
 **Part 2 — Compare like with like**
 
-- Each sending-off is compared with matches that reached the same minute with no card, the same goal difference and a similar gap in strength between the sides.
+- Each sending-off is compared with matches that reached the same minute with no card so far, the same goal difference and a similar gap in strength between the sides.
 - Counting starts two minutes after the card, so a penalty given with it isn't included.
 - Only a match's first sending-off counts, and only up to the 80th minute.
 - Ranges are 95% intervals from resampling matches 1,000 times.
@@ -41,9 +41,11 @@ Goals from two minutes after the card to full time, compared with similar matche
 |---|---|---|
 | Side with ten men | -40% | -43% to -38% |
 | Opponents | +48% | +44% to +51% |
-| Both sides together | +6% | +4% to +8% |
+| Both sides together | +5.5% | +3.5% to +7.7% |
 
-![The simple before-and-after comparison gives +42%, the matched comparison +6%](results/total_goals.png)
+Part of the gap between the sides was there before the card. Allowing for that, the ten men's figure is nearer -31% and the opponents' +32%. The [limitations](#limitations) explain why.
+
+![The simple before-and-after comparison gives +42%, the matched comparison +5.5%](results/total_goals.png)
 
 My count of sendings-off, against the [Premier League's published totals](https://www.premierleague.com/news/3533373):
 
@@ -57,7 +59,7 @@ My count of sendings-off, against the [Premier League's published totals](https:
 - **The total hardly changes.** A sending-off adds about 0.07 goals to a match, or one extra goal every 14 matches.
 - **It costs about a third of a point.** Sides down to ten men average 0.80 points where similar sides average 1.15.
 - **It costs most when the match is level.** The average drops from 1.25 points to 0.75. For a side already losing it drops from 0.31 to 0.14.
-- **The pattern holds everywhere I looked.** Early or late, home or away, straight red or second yellow, the change in scoring is about the same.
+- **The ten men's drop is steady, but the opponents' gain isn't.** The drop is about 40% whether the card is early or late, home or away, straight red or second yellow. Opponents gain more when the ten men were winning (+59%, against +44% when level) and when the home side loses a player (+55%, against +43% for the away side).
 - **Trouble starts before the card.** In the 15 minutes before it, the side about to lose a player was already scoring 13% less than expected and conceding 12% more. The total was unchanged.
 
 ## Limitations
@@ -66,7 +68,7 @@ My count of sendings-off, against the [Premier League's published totals](https:
 - **Strength is measured over the whole season**, including matches played later. That suits describing what happened, but wouldn't work for prediction.
 - **Added time is counted in the last minute of its half**, because the source doesn't record how long each half ran.
 - **A few cards are probably misread.** Managers are spotted by never having scored, assisted or been substituted in that league, so a goalkeeper or little-used player can be mistaken for one. 238 cards out of about 10,900 were removed this way.
-- **Later cards aren't handled separately.** If a second player goes off after counting has started, the match stays in.
+- **Later cards aren't handled separately.** If a second player goes off after counting has started, the match stays in. So do comparison matches that had a card later on, because dropping them would mean choosing matches by what happened next.
 - **I checked the count of sendings-off against official figures for England only.**
 
 ## Tech Stack
@@ -75,7 +77,7 @@ Python · SQL (DuckDB) · pandas · NumPy · SciPy · Matplotlib · pytest · Ju
 
 ## Reproduce
 
-Needs Python 3.12 or newer. The download is about 150 MB.
+Needs Python 3.12 or newer. The download is about 150 MB, and can be run again if it's interrupted.
 
 ```bash
 python -m venv .venv
