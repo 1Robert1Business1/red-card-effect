@@ -1,7 +1,14 @@
 data/raw/
 data/*.duckdb
+data/*.duckdb.wal
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 .venv/
 venv/
+.env
+.env.*
+*.key
+*.pem
+CLAUDE.md
+.claude/
