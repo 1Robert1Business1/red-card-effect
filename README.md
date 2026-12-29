@@ -4,7 +4,7 @@
 
 What happens to the goals in a football match after a player is sent off? I compared 6,167 sendings-off with similar matches that had no card by the same minute, using 49,055 matches from 12 European leagues. Five leagues run from 2009-10 and seven from 2014-15, all up to 2024-25.
 
-**A red card mostly moves goals from one side to the other. It adds very few.**
+**A red card mostly moves goals from one side to the other. On average it adds very few, but that depends on which side loses the player.**
 
 ![Goals before and after a sending-off for each side, compared with similar matches](results/timeline.png)
 
@@ -58,7 +58,8 @@ My count of sendings-off, against the [Premier League's published totals](https:
 
 ## Key Findings
 
-- **The total hardly changes.** A sending-off adds about 0.07 goals to a match, or one extra goal every 14 matches.
+- **On average the total hardly changes.** A sending-off adds about 0.07 goals to a match, or one extra goal every 14 matches.
+- **It depends which side loses the player.** Total goals rise 12% when a much weaker side is carded (8% to 17%) and fall about 5% when a much stronger side is (-10% to 0%). A [2009 study](https://doi.org/10.2202/1559-0410.1146) by Vecer, Kopriva and Ichiba found the same pattern using betting data from two tournaments.
 - **It costs about a third of a point.** Sides down to ten men average 0.80 points where similar sides average 1.15.
 - **It costs most when the match is level.** The average drops from 1.25 points to 0.75. For a side already losing it drops from 0.31 to 0.14.
 - **The ten men's drop is steady, but the opponents' gain isn't.** The drop is about 40% whether the card is early or late, home or away, straight red or second yellow. Opponents gain more when the ten men were winning (+59%, against +44% when level) and when the home side loses a player (+55%, against +43% for the away side).

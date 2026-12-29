@@ -1,0 +1,6 @@
+side_with_ten_men,cards,ten_men,ten_men_low,ten_men_high,opponents,opponents_low,opponents_high,both_sides,both_sides_low,both_sides_high,extra_goals,extra_goals_low,extra_goals_high
+Much weaker,1355,0.533,0.478,0.594,1.387,1.324,1.452,1.123,1.077,1.171,0.172,0.107,0.242
+Weaker,1389,0.624,0.572,0.679,1.432,1.366,1.511,1.083,1.042,1.134,0.104,0.054,0.167
+Evenly matched,1293,0.592,0.538,0.645,1.522,1.439,1.601,1.061,1.011,1.112,0.073,0.014,0.135
+Stronger,1201,0.589,0.538,0.643,1.571,1.489,1.658,1.026,0.974,1.077,0.032,-0.032,0.094
+Much stronger,929,0.63,0.578,0.68,1.622,1.492,1.742,0.948,0.899,1.001,-0.073,-0.143,0.002
