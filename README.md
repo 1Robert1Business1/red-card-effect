@@ -1,5 +1,7 @@
 # Red Card Effect
 
+[![tests](https://github.com/1Robert1Business1/red-card-effect/actions/workflows/tests.yml/badge.svg)](https://github.com/1Robert1Business1/red-card-effect/actions/workflows/tests.yml)
+
 What happens to the goals in a football match after a player is sent off? I compared 6,167 sendings-off with similar matches that had no card by the same minute, using 49,055 matches from 12 European leagues. Five leagues run from 2009-10 and seven from 2014-15, all up to 2024-25.
 
 **A red card mostly moves goals from one side to the other. It adds very few.**
